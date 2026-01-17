@@ -96,4 +96,14 @@ public class LRUCache<K, V>{
         removeNode(node);
         addToHead(node);
     }
+
+    public boolean manualDeletion(K key){
+        //remove node & update map and shrink size
+        Node<K ,V> node = cache.get(key);
+        if(node == null)    return false;
+
+        removeNode(node);
+        cache.remove(key);
+        return true;
+    }
 }

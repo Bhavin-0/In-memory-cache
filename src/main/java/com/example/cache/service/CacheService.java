@@ -25,4 +25,8 @@ public class CacheService {
     public String get(String key){
         return cache.get(key);
     }
+
+    public boolean delete(String key){
+        return cache.manualDeletion(key);
+    }
 }

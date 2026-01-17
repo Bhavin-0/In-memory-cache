@@ -4,6 +4,7 @@ import com.example.cache.service.CacheService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.sql.SQLOutput;
 import java.util.Map;
 
 @RestController
@@ -37,4 +38,14 @@ public class CacheController {
     }
     //use path variable -> return response
 
+    @DeleteMapping("/{key}")
+    public ResponseEntity<Void> delete(@PathVariable key){
+        boolean deleted = cacheService.delete(key);
+
+        if(!deleted){
+            return ResponseEntity.noContent().build();
+        }else {
+            return ResponseEntity.ok().build();
+        }
+    }
 }
