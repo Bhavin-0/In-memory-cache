@@ -251,5 +251,5 @@ Data Structures & Algorithms · LRU Cache Design · HashMap Internals · Doubly 
 
 ## Author
 
-**Philip Mishra**
+**Bhavin Joshi**
 GitHub: [@Bhavin-0](https://github.com/Bhavin-0)
